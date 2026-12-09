@@ -1,12 +1,12 @@
 <div align="center">
 
-# Belma Bruner
+# Belma Bruner (ex Gutlic)
 
 **Engineer by trade, hacker by habit, product thinker at heart.**
 
 engineering leader · open source advocate · builder · Croatia
 
-[belma.io](https://belma.io) &nbsp;·&nbsp; [@belmadzi](https://x.com/belmadzi)
+[belma.io](https://belma.io) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/belmagutlic) &nbsp;·&nbsp; [@belmadzi](https://x.com/belmadzi)
 
 </div>
 
