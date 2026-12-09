@@ -51,14 +51,14 @@ My focus is developer tooling & experience, security and agentic engineering. La
 ### Talks
 
 - [Keeping your users' private parts private](https://www.youtube.com/watch?v=r5_oCBN0MJ8): EthCC, on building privacy-preserving products that don't dox their users.
-- [Women in Tech: Redefining Privacy with Zero-Knowledge](https://www.youtube.com/watch?v=OtfDSR8cNlA): Split Tech City, a plain-language tour of zero-knowledge proofs.
+- [Redefining Privacy with Zero-Knowledge](https://www.youtube.com/watch?v=OtfDSR8cNlA): Split Tech City, a plain-language tour of zero-knowledge proofs.
 - [Securing Decentralized Systems with MPC](https://www.youtube.com/watch?v=lWBsKuQkfJw): Infobip Shift, on removing single points of failure with multi-party computation.
-- [Open Source Development: What Are We Doing Wrong?](https://ethcc.io/speakers/belma-gutlic): EthCC, on building welcoming open source communities.
+- [Open Source Development: What Are We Doing Wrong?]([https://ethcc.io/speakers/belma-gutlic)](https://www.youtube.com/watch?v=r-JuKG8ySEw): EthCC, on building welcoming open source communities.
 - [Who Captures the Value: The Protocol or the dApp?](https://ethcc.io/speakers/belma-gutlic): EthCC panel.
 
 ### Giving back
 
 - **[UBIK](https://ubik.hr)**: former board member of the Croatian Association for Blockchain and Cryptocurrency, which runs workshops and meetups, mentors people, and works on regulation in Croatia.
-- **[BlockSplit](https://blocksplit.net/)**: on the organizing team of this blockchain conference in Split, where I was responsible for the program and agenda.
-- **Alice in Blockchains**: co-founder and board member of a non-profit that helps women grow in fintech and blockchain.
-- **[Web3 Tales](https://web3tales.io/)**: the conference run by a 100% female volunteer team. I co-founded it and lead the program, from the first edition at Zagreb's Museum of Contemporary Art to the DeFi-focused second one.
+- **[BlockSplit](https://blocksplit.net)**: on the organizing team of this blockchain conference in Split, where I was responsible for the program and agenda.
+- **[Alice in Blockchains](https://www.aliceinblockchains.io)**: co-founder and board member of a non-profit that helps women grow in fintech and blockchain.
+- **[Web3 Tales](https://web3tales.io)**: the conference run by a 100% female volunteer team. I co-founded it and lead the program, from the first edition at Zagreb's Museum of Contemporary Art to the DeFi-focused second one.
